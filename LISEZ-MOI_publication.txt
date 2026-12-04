@@ -1,0 +1,16 @@
+PUBLIER SUR GITHUB (PowerShell)
+
+1. Sur github.com : New repository > nom : tp-services-reseaux-avances > Public > ne pas cocher "Add a README" > Create.
+2. Extraire ce zip, puis dans PowerShell :
+
+cd C:\Users\<TON-NOM>\Downloads\tp-services-reseaux-avances\tp-services-reseaux-avances
+git init
+git add .
+git commit -m "Rapports TP SSH, RDP et VNC/noVNC"
+git branch -M main
+git remote add origin https://github.com/<TON-PSEUDO>/tp-services-reseaux-avances.git
+git push -u origin main
+
+(Si Git demande un nom/e-mail : git config --global user.name "Ndeye Anta FAYE" puis git config --global user.email "ton@email")
+
+Lien a envoyer au prof : https://github.com/<TON-PSEUDO>/tp-services-reseaux-avances
