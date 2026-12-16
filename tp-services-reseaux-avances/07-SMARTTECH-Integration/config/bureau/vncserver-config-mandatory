@@ -1,0 +1,5 @@
+# /etc/tigervnc/vncserver-config-mandatory
+# VNC n'écoute qu'en local : on y accède uniquement via noVNC (port 6080).
+$localhost = "yes";
+$geometry = "1280x800";
+$session = "xfce";

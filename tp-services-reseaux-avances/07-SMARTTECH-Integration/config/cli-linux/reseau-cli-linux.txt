@@ -1,0 +1,5 @@
+# cli-linux : carte enp0s3 sur le réseau hôte uniquement, configurée par DHCP (Kea).
+# Réglage NetworkManager pour que cli-linux réessaie le DHCP indéfiniment
+# (utile si cli-linux démarre avant srv) :
+nmcli con mod netplan-enp0s3 ipv4.dhcp-timeout infinity connection.autoconnect-retries 0
+# /etc/resolv.conf -> ../run/systemd/resolve/stub-resolv.conf (DNS reçu par DHCP via systemd-resolved)

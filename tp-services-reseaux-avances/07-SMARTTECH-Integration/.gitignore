@@ -1,0 +1,3 @@
+# Fichiers d identifiants crees sur les machines : jamais dans le depot
+*.cred
+*.pcap

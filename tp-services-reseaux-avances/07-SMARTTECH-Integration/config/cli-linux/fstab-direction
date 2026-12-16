@@ -1,0 +1,5 @@
+# Ligne ajoutée à /etc/fstab sur cli-linux : montage permanent du partage Direction de PC-WIN.
+# - par le nom DNS pc-win.glsi.lan (zone glsi.lan servie par srv) ;
+# - identifiants dans /root/.smarttech/pcwin-direction.cred (root, mode 600, hors dépôt) ;
+# - SMB 3.1.1 chiffré (seal), monté à la demande par systemd (x-systemd.automount).
+//pc-win.glsi.lan/Direction  /mnt/direction  cifs  credentials=/root/.smarttech/pcwin-direction.cred,vers=3.1.1,seal,uid=anta,gid=anta,file_mode=0660,dir_mode=0770,_netdev,nofail,x-systemd.automount,x-systemd.mount-timeout=20  0  0

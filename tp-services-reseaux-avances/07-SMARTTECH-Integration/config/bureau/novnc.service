@@ -1,0 +1,15 @@
+# /etc/systemd/system/novnc.service
+# noVNC : http://bureau.glsi.lan:6080/vnc.html -> VNC local :2 (5902)
+[Unit]
+Description=noVNC (websockify) vers le bureau VNC :2
+After=network-online.target NetworkManager-wait-online.service tigervncserver@:2.service
+Wants=network-online.target tigervncserver@:2.service
+
+[Service]
+User=nobody
+ExecStart=/usr/bin/websockify --web /opt/noVNC 192.168.56.10:6080 localhost:5902
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

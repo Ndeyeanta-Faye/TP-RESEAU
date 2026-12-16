@@ -1,0 +1,18 @@
+// /etc/bind/named.conf.options
+options {
+    directory "/var/cache/bind";
+
+    // 192.168.1.43 : adresse en pont (TP DNS précédent)
+    // 192.168.56.10 : réseau hôte uniquement SMARTTECH
+    listen-on { 127.0.0.1; 192.168.1.43; 192.168.56.10; };
+    listen-on-v6 { none; };
+
+    allow-query     { localhost; 192.168.1.0/24; 192.168.56.0/24; };
+    recursion yes;
+    allow-recursion { localhost; 192.168.1.0/24; 192.168.56.0/24; };
+    forwarders { 8.8.8.8; 1.1.1.1; };
+    allow-transfer { none; };
+
+    dnssec-validation auto;
+    version "non communiquee";
+};

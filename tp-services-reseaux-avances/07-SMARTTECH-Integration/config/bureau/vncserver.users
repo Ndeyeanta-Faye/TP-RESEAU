@@ -1,0 +1,2 @@
+# /etc/tigervnc/vncserver.users - session VNC :2 (port 5902) pour anta
+:2=anta

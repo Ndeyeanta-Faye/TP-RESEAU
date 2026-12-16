@@ -1,0 +1,39 @@
+# spec/matrice-droits.yaml - SMARTTECH (glsi.lan)
+# Source unique des droits : le script scripts/appliquer-matrice.py
+# crée/met à jour les comptes, groupes, comptes Samba et dossiers,
+# et tests/lancer-tests.sh génère un test par ligne de cette matrice.
+#
+# Droits possibles : ecriture | lecture | aucun
+# Un droit donné à un utilisateur est prioritaire sur celui de ses groupes.
+
+groupes:
+  glsi:
+    description: Personnel de SMARTTECH
+  direction:
+    description: Direction générale
+
+utilisateurs:
+  bouki:
+    nom: Bouki
+    groupes: [glsi]
+  toto:
+    nom: Toto
+    groupes: [glsi]
+  dg:
+    nom: Directeur général
+    groupes: [glsi, direction]
+
+partages:
+  projets:
+    chemin: /srv/samba/projets
+    description: Projets de l'entreprise
+    chiffrement: facultatif
+    droits:
+      glsi: ecriture
+
+  direction:
+    chemin: /srv/samba/direction
+    description: Documents de la direction
+    chiffrement: obligatoire
+    droits:
+      direction: ecriture

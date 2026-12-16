@@ -1,0 +1,27 @@
+network:
+  version: 2
+  ethernets:
+    NM-17666814-aead-4141-ad1c-8af58c0059ac:
+      renderer: NetworkManager
+      match:
+        name: "enp0s8"
+      addresses:
+      - "192.168.56.10/24"
+      nameservers:
+        addresses:
+        - 192.168.56.10
+      wakeonlan: true
+      networkmanager:
+        uuid: "17666814-aead-4141-ad1c-8af58c0059ac"
+        name: "hote-uniquement"
+        passthrough:
+          connection.timestamp: "1797428037"
+          connection.wait-device-timeout: "120000"
+          ethernet._: ""
+          ipv4.dns-search: "glsi.lan;"
+          ipv4.ignore-auto-dns: "true"
+          ipv4.never-default: "true"
+          ipv6.addr-gen-mode: "default"
+          ipv6.method: "disabled"
+          ipv6.ip6-privacy: "-1"
+          proxy._: ""

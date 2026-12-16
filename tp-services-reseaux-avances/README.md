@@ -13,3 +13,4 @@ Ce dépôt regroupe mes rapports de travaux pratiques du module Services Réseau
 4. [TP 4 : Déploiement et pilotage d’un serveur DHCP avec Kea](04-DHCP-Kea/README.md)
 5. [TP 5 : Mise en place d’un serveur DNS avec BIND9](05-DNS-BIND9/README.md)
 6. [TP 6 : Partage de fichiers entre Windows et Linux avec SMB et Samba](06-SMB-Samba/README.md)
+7. [TP 7 : PME SMARTTECH, intégration de Kea, DNS, SSH, RDP, noVNC et SMB/Samba](07-SMARTTECH-Integration/README.md)

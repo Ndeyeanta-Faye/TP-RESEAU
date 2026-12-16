@@ -1,0 +1,24 @@
+// /etc/bind/named.conf.local
+// Zones du TP DNS précédent (conservées)
+zone "polytech.local" {
+    type master;
+    file "/etc/bind/zones/db.polytech.local";
+};
+
+zone "1.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/zones/db.192.168.1";
+};
+
+// SMARTTECH : zone directe et zone inverse du réseau hôte uniquement
+zone "glsi.lan" {
+    type master;
+    file "/etc/bind/zones/db.glsi.lan";
+    allow-transfer { none; };
+};
+
+zone "56.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/zones/db.192.168.56";
+    allow-transfer { none; };
+};
